@@ -1,3 +1,4 @@
+
 # C Programming Collection
 
 A comprehensive collection of **284 C programs** organized by topic and difficulty level. This repository contains well-documented, practical C programming examples covering fundamental concepts to advanced topics.
@@ -103,7 +104,7 @@ Implementation of various data structures
 - **Tree Traversals**: Inorder, preorder, postorder
 - **Graph Algorithms**: Basic graph operations
 
-### 09_Mathematical (11 programs)
+### 08_Mathematical (11 programs)
 Mathematical computations and algorithms
 - Prime number checking
 - Perfect number identification
@@ -111,7 +112,7 @@ Mathematical computations and algorithms
 - Mathematical series calculations
 - Number theory applications
 
-### 10_Patterns (15 programs)
+### 09_Patterns (15 programs)
 Pattern printing and visual output
 - Star patterns
 - Number patterns
@@ -119,7 +120,7 @@ Pattern printing and visual output
 - Pyramid and diamond patterns
 - Spiral patterns
 
-### 11_Number_Theory (19 programs)
+### 10_Number_Theory (19 programs)
 Advanced number theory concepts
 - Armstrong number checking
 - Strong number verification
@@ -128,7 +129,7 @@ Advanced number theory concepts
 - Niven number validation
 - Generic root calculation
 
-### 13_Encryption_Security (6 programs)
+### 11_Encryption_Security (6 programs)
 Encryption, decryption, and security algorithms
 - Basic string encryption
 - XOR encryption/decryption
@@ -136,7 +137,7 @@ Encryption, decryption, and security algorithms
 - ASCII-based encryption
 - Security algorithms
 
-### 14_Utilities (1 program)
+### 12_Utilities (1 program)
 Utility functions and helper programs
 - General utility functions
 
@@ -181,10 +182,10 @@ gcc hello_ganesh.c -o hello_ganesh
 
 ### Advanced Level
 7. Master `07_Data_Structures/` - Implement complex structures
-8. Solve `09_Mathematical/` - Mathematical algorithms
-9. Create `10_Patterns/` - Visual programming
-10. Analyze `11_Number_Theory/` - Advanced number concepts
-11. Secure `13_Encryption_Security/` - Security programming
+8. Solve `08_Mathematical/` - Mathematical algorithms
+9. Create `09_Patterns/` - Visual programming
+10. Analyze `10_Number_Theory/` - Advanced number concepts
+11. Secure `11_Encryption_Security/` - Security programming
 
 ## 🔧 Features
 
